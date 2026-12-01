@@ -1,0 +1,5 @@
+42 
+create_pg_rails -xl_area 1912000 -yb_area 1912000 -xr_area 15128000 -yt_area 15128000 -nets {VDD VSS} -layer MET1 -width 0.14
+43 
+create_pg_rings -nets "VDD" -layers "MET1 MET2" -widths 4u -xl_area 1912000 -yb_area 1912000 -xr_area 15128000 -yt_area 15166000 -location internal -insert_vias false
+create_pg_rings -nets "VSS" -layers "MET1 MET2" -widths 4u -xl_area 1974000 -yb_area 1974000 -xr_area 15066000 -yt_area 15066000 -location internal -insert_vias false
